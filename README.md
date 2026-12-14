@@ -1,3 +1,6 @@
+> **已并入 llm-user-simulation-agent 的 evaluation/amazon_instruments 目录：**[https://github.com/simonshi-stu/llm-user-simulation-agent/tree/main/evaluation/amazon_instruments](https://github.com/simonshi-stu/llm-user-simulation-agent/tree/main/evaluation/amazon_instruments)。后续更新在那里进行。
+> **Moved:** this project now lives in [llm-user-simulation-agent/evaluation/amazon_instruments](https://github.com/simonshi-stu/llm-user-simulation-agent/tree/main/evaluation/amazon_instruments); further updates happen there.
+
 <a name="chinese"></a>
 # Amazon 乐器评论评测与诊断 Agent
 
